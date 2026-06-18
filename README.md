@@ -1,0 +1,1 @@
+# CSharp-Data-Lake-Ingester\n\n## Overview\nEnterprise-grade data lake ingester implementation in CSharp.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/CSharp-Data-Lake-Ingester.git\ncd CSharp-Data-Lake-Ingester\n# Build instructions depend on the language\n```\n

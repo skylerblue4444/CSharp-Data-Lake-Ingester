@@ -1,0 +1,1 @@
+using System;\n\nclass Program {\n    static void Main() {\n        Console.WriteLine("Starting CSharp-Data-Lake-Ingester service...");\n    }\n}\n
